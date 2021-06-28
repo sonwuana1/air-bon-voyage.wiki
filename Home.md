@@ -1,4 +1,9 @@
 Welcome to the air-bon-voyage wiki!
 
 
+
+AirBonVoyage is an [AirBnB](https://www.airbnb.com/) clone, that allows users to book hotels and lodges around the world featured on BTS' Bon Voyage series.
+
+
+
 ## [MVP Feature List](https://github.com/sonwuana1/air-bon-voyage/wiki/MVP-Feature-List)
