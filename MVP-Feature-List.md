@@ -1,32 +1,42 @@
 MVP Feature List
 ================
 
-ArmyUploads is a Flickr clone, that allows users to view, update, and delete their photos and albums of their favorite BTS members.
+AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges around the world featured on BTS' Bon Voyage series.
 
 [](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#1-new-account-creation-log-in-log-out)1\. New account creation, log in, log out
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
 -   Users can sign up, log in, and log out.
--   Users can't use certain features without logging in (view photos).
--   Logged in users are directed to the home page which displays all of their albums and photos.
--   Logged out users are directed to the home page which displays no albums or photos.
+-   Users can't use certain features without logging in (bookings).
+-   Logged in users can upload their profile photo and add a short description about themselves.
+-   Logged in users are directed to the home page which displays all of their current bookings as well as spots to book.
+-   Logged out users are directed to the home page.
 
 [](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#2-hosting-on-heroku)2\. Hosting on Heroku
 -----------------------------------------------------------------------------------------------------------
 
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#3-albums)3\. Albums
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#3-albums)3\. Spots
 -------------------------------------------------------------------------------------
 
--   Logged in users can retrieve all of their albums on the home page.
--   Logged in users can post new albums on the homepage.
--   Logged in users can edit and delete an album on the album's page.
+-   Logged in users can view all available spots.
+-   Logged in users can book those spots on specified dates.
+-   Logged in users can view all reviews on a specified spot.
 
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#4-photos)4\. Photos
+
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#4-photos)4\. Bookings
 -------------------------------------------------------------------------------------
 
--   Logged in users can retrieve all of their photos on the home page.
--   Logged in users can post new photos on album page.
--   Logged in users can delete a photo on the photo page.
+-   Logged in users can retrieve all of their bookings on the home page.
+-   Logged in users can edit and delete their bookings.
+
+
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#4-photos)4\. Reviews
+-------------------------------------------------------------------------------------
+
+-   Logged in users can rate/review spots previously traveled to.
+-   Logged in users can edit and delete their reviews.
+
+
 
 [](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#5-production-readme)5\. Production README
 -----------------------------------------------------------------------------------------------------------
