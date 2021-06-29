@@ -13,7 +13,7 @@ AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges aro
 -   Logged out users are directed to the home page.
 
 
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#3-albums)3\. Spots
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#3-albums)2\. Spots
 -------------------------------------------------------------------------------------
 
 -   Logged in users can view all available spots.
@@ -21,7 +21,7 @@ AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges aro
 -   Logged in users can view all reviews on a specified spot.
 
 
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#4-photos)4\. Bookings
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#4-photos)3\. Bookings
 -------------------------------------------------------------------------------------
 
 -   Logged in users can retrieve all of their bookings on the home page.
@@ -35,8 +35,11 @@ AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges aro
 -   Logged in users can edit and delete their reviews.
 
 
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#2-hosting-on-heroku)5\. Hosting on Heroku
+-----------------------------------------------------------------------------------------------------------
 
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#5-production-readme)5\. Production README
+
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#5-production-readme)6\. Production README
 -----------------------------------------------------------------------------------------------------------
 
 -   Brief explanation of what the app is and does.
@@ -47,7 +50,3 @@ AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges aro
 -   Discussion of two features that show off the team's technical abilities
 -   Discussion of both challenges faced and the way the team solved them
 -   Code snippets to highlight the best code
-
-
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#2-hosting-on-heroku)2\. Hosting on Heroku
------------------------------------------------------------------------------------------------------------
