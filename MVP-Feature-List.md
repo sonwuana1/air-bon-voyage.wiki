@@ -12,8 +12,6 @@ AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges aro
 -   Logged in users are directed to the home page which displays all of their current bookings as well as spots to book.
 -   Logged out users are directed to the home page.
 
-[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#2-hosting-on-heroku)2\. Hosting on Heroku
------------------------------------------------------------------------------------------------------------
 
 [](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#3-albums)3\. Spots
 -------------------------------------------------------------------------------------
@@ -49,3 +47,7 @@ AirBonVoyage is an AirBnB clone, that allows users to book hotels and lodges aro
 -   Discussion of two features that show off the team's technical abilities
 -   Discussion of both challenges faced and the way the team solved them
 -   Code snippets to highlight the best code
+
+
+[](https://github.com/sonwuana1/ArmyUploads/wiki/MVP-Feature-List#2-hosting-on-heroku)2\. Hosting on Heroku
+-----------------------------------------------------------------------------------------------------------
