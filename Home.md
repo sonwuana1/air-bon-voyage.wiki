@@ -8,4 +8,4 @@ List of features needed for the minimum viable product, MVP
 
 ## [Database Schema and Backend Routes](https://github.com/sonwuana1/air-bon-voyage/wiki/Database-Schema-and-Backend-Routes)
 
-## Wireframes and Front End Routes
+## [Wireframes and Front End Routes](https://github.com/sonwuana1/air-bon-voyage/wiki/Wireframes-and-Front-End-Routes)
