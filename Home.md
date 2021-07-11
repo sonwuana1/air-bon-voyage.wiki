@@ -7,3 +7,5 @@ AirBonVoyage is an [AirBnB](https://www.airbnb.com/) clone, that allows users to
 List of features needed for the minimum viable product, MVP
 
 ## [Database Schema and Backend Routes](https://github.com/sonwuana1/air-bon-voyage/wiki/Database-Schema-and-Backend-Routes)
+
+## Wireframes and Front End Routes
