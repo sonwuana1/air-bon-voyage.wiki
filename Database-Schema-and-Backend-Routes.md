@@ -1,5 +1,6 @@
 Database Schema
 ---------------
+<img width="987" alt="Screen Shot 2021-07-11 at 10 44 08 AM" src="https://user-images.githubusercontent.com/69067446/125205018-05992a00-e235-11eb-9f83-53490856da41.png">
 
 Backend Routes
 --------------
